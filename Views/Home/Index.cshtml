@@ -1,0 +1,176 @@
+﻿@using P2WebMVC.Types
+@model P2WebMVC.Models.ViewModels.ProductViewModel
+
+@{
+    ViewData["Title"] = "Shefaaf Foods & Spices";
+}
+
+<!-- ================= HERO ================= -->
+<section class="ftco-section" style="background:#faf7f2; padding:80px 0;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- TEXT -->
+            <div class="col-md-6 mb-4 mb-md-0">
+                <span class="text-uppercase text-muted small letter-spacing">
+                    Authentic Kashmiri Foods
+                </span>
+
+                <h1 class="mt-3 mb-4" style="font-weight:700; line-height:1.25;">
+                    Pure Taste.<br />
+                    <span style="color:#8B5E3C;">Honest Ingredients.</span>
+                </h1>
+
+                <p class="text-muted mb-4" style="max-width:480px;">
+                    Shefaaf Foods & Spices brings you handpicked spices,
+                    dry fruits, saffron, dates and wellness products —
+                    sourced responsibly from the valleys of Kashmir.
+                </p>
+
+                <a asp-controller="Product"
+                   asp-action="Index"
+                   class="btn btn-dark px-5 py-3 rounded-pill">
+                    Explore Products
+                </a>
+            </div>
+
+            <!-- IMAGE -->
+            <div class="col-md-6 text-center">
+                <img src="/images/banner.png"
+                     class="img-fluid rounded shadow-sm"
+                     alt="Shefaaf Foods & Spices"
+                     style="max-height:420px;" />
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= TRUST ================= -->
+<section class="ftco-section bg-white py-5">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h5 class="mb-2">🌿 100% Natural</h5>
+                <p class="text-muted small mb-0">
+                    No additives. No artificial processing.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h5 class="mb-2">🏔 Kashmir Sourced</h5>
+                <p class="text-muted small mb-0">
+                    Direct from farmers & trusted suppliers.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="mb-2">📦 Hygienic Packing</h5>
+                <p class="text-muted small mb-0">
+                    Freshness preserved from source to home.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="ftco-section" style="background:#f6f3ee; padding:60px 0;">
+    <div class="container text-center">
+
+        <h3 class="mb-4 font-weight-bold">Shop by Category</h3>
+
+        <div class="d-flex flex-wrap justify-content-center">
+            @foreach (ProductCategory cat in Enum.GetValues(typeof(ProductCategory)))
+            {
+                if (cat == ProductCategory.All) { continue; }
+
+                <a asp-controller="Product"
+                   asp-action="Index"
+                   asp-route-category="@cat"
+                   class="btn btn-outline-dark m-2 px-4 py-2 rounded-pill">
+                    @cat
+                </a>
+            }
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= BEST SELLERS ================= -->
+<section class="ftco-section bg-white py-5">
+    <div class="container">
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8 text-center">
+                <h2 class="mb-2">Best Sellers</h2>
+                <p class="text-muted mb-0">
+                    Products our customers trust the most
+                </p>
+            </div>
+        </div>
+
+        <div class="row">
+
+            @foreach (var product in Model.Products.Take(8))
+            {
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="border rounded-lg p-3 h-100 text-center">
+
+                        <a asp-controller="Product"
+                           asp-action="Details"
+                           asp-route-productId="@product.ProductId">
+                            <img src="@product.ImageUrl"
+                                 class="img-fluid mb-3"
+                                 alt="@product.Name" />
+                        </a>
+
+                        <h6 class="mb-1 font-weight-semibold">@product.Name</h6>
+
+                        @if (!string.IsNullOrWhiteSpace(product.Weight))
+                        {
+                            <p class="text-muted small mb-1">@product.Weight</p>
+                        }
+
+                        <p class="mb-3">
+                            <span class="text-muted mr-2">
+                                ₹@product.Price
+                            </span>
+                            <strong>
+                                ₹@(product.Price - (product.Price * product.Discount / 100))
+                            </strong>
+                        </p>
+
+                        <a asp-controller="Product"
+                           asp-action="AddToCart"
+                           asp-route-productId="@product.ProductId"
+                           class="btn btn-sm btn-dark w-100 rounded-pill">
+                            Add to Cart
+                        </a>
+
+                    </div>
+                </div>
+            }
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= BRAND STORY ================= -->
+<section class="ftco-section" style="background:#faf7f2; padding:70px 0;">
+    <div class="container text-center">
+
+        <h3 class="mb-3 font-weight-bold">Why Shefaaf?</h3>
+
+        <p class="text-muted mx-auto mb-0" style="max-width:700px; line-height:1.7;">
+            “Shefaaf” means transparent and pure.  
+            We believe food should be honest — grown naturally,
+            handled responsibly, and delivered with integrity.
+            What reaches your kitchen is exactly what nature intended.
+        </p>
+
+    </div>
+</section>

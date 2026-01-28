@@ -1,0 +1,440 @@
+@using Microsoft.EntityFrameworkCore
+@inject P2WebMVC.Data.SqlDbContext dbContext
+
+@{
+    var userId = Context.Session.GetString("UserId");
+
+    int cartCount = 0;
+
+    User? user = null;
+
+
+
+
+    if (!string.IsNullOrEmpty(userId) && Guid.TryParse(userId, out var parsedUserId))
+    {
+        user = await dbContext.Users.FirstOrDefaultAsync(u => u.UserId == parsedUserId);
+        cartCount = await dbContext.Carts
+        .Where(c => c.UserId == parsedUserId)
+        .SumAsync(c => c.CartItems.Count);
+    }
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] | Shefaaf Foods And Spices</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="~/css/animate.css">
+
+    <link rel="stylesheet" href="~/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="~/css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="~/css/magnific-popup.css">
+
+    <link rel="stylesheet" href="~/css/aos.css">
+
+    <link rel="stylesheet" href="~/css/ionicons.min.css">
+
+    <link rel="stylesheet" href="~/css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="~/css/jquery.timepicker.css">
+
+
+    <link rel="stylesheet" href="~/css/flaticon.css">
+    <link rel="stylesheet" href="~/css/icomoon.css">
+
+
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true">
+
+
+
+    <style>
+        .dropdown-item:hover {
+            background-color: #ffa45c !important;
+            color: white !important;
+            transition: 0.2s ease-in-out;
+        }
+    </style>
+
+</head>
+
+<body class="goto-here">
+
+
+    <div class="py-1 bg-black">
+        <div class="container">
+            <div class="row no-gutters d-flex align-items-start align-items-center px-md-0">
+                <div class="col-lg-12 d-block">
+                    <div class="row d-flex">
+                        <div class="col-md pr-4 d-flex topper align-items-center">
+                            <div class="icon mr-2 d-flex justify-content-center align-items-center"><span
+                                    class="icon-phone2"></span></div>
+                            <span class="text">+91 99068754119</span>
+                        </div>
+                        <div class="col-md pr-4 d-flex topper align-items-center">
+                            <div class="icon mr-2 d-flex justify-content-center align-items-center"><span
+                                    class="icon-paper-plane"></span></div>
+                            <span class="text">
+                                <a href="mailto:info@shefaaffoodsandspices.com"
+                                    style="color: inherit; text-decoration: none;">
+                                     info.shefaaffoods@gmail.com
+                                </a>
+                            </span>
+                        </div>
+                        <div class="col-md-5 pr-4 d-flex topper align-items-center text-lg-right">
+                            <span class="text">3-7 Business days delivery &amp; Free Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+        <div class="container">
+
+
+
+            @if (user == null)
+            {
+                <a class="navbar-brand" asp-controller="home" asp-action="index">Shefaaf Foods And Spices</a>
+            }
+            else
+            {
+                <a class="navbar-brand" asp-controller="home" asp-action="userIndex">Shefaaf Foods And Spices</a>
+
+            }
+
+
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav"
+                aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="oi oi-menu"></span> Menu
+            </button>
+
+            <div class="collapse navbar-collapse" id="ftco-nav">
+                <ul class="navbar-nav ml-auto">
+
+                    @if (user == null)
+                    {
+                        <li class="nav-item active"><a asp-controller="home" asp-action="index" class="nav-link"
+                                style="font-size: 12px; font-weight: 600;">Home</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item active"><a asp-controller="home" asp-action="UserIndex" class="nav-link"
+                                style="font-size: 12px; font-weight: 600;">Home</a>
+                        </li>
+
+                    }
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " href="#" id="navbarDropdown" role="button"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                            style="font-size: 12px; font-weight: 600;">
+                            Shop
+                        </a>
+
+
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item  " style="font-size: 12px; font-weight: 600;"
+                                asp-controller="product" asp-action="index" asp-route-category="all">All products</a>
+                            <a class="dropdown-item " style="font-size: 12px; font-weight: 600;"
+                                asp-controller="product" asp-action="index" asp-route-category="Powdespices">Spices</a>
+                            <a class="dropdown-item " style="font-size: 12px; font-weight: 600;"
+                                asp-controller="product" asp-action="index" asp-route-category="women">Dates</a>
+                            <a class="dropdown-item " style="font-size: 12px; font-weight: 600;"
+                                asp-controller="product" asp-action="index" asp-route-category="Others">Other</a>
+                            <a class="dropdown-item " style="font-size: 12px; font-weight: 600;"
+                                asp-controller="product" asp-action="index"
+                                asp-route-category="accessories">Saffron</a>
+                        </div>
+                    </li>
+
+
+
+
+                    <li class="nav-item"><a asp-controller="home" style="font-size: 12px; font-weight: 600;"
+                            asp-action="about" class="nav-link ">About Us</a></li>
+                    <li class="nav-item">
+                        <a href="/files/Catalog.pdf" class="nav-link" style="font-size: 12px; font-weight: 600;"
+                            download> Catalog </a>
+                    </li>
+                    <li class="nav-item"><a style="font-size: 12px; font-weight: 600;" asp-controller="home"
+                            asp-action="contact" class="nav-link ">Contact</a></li>
+
+                    <li class="nav-item">
+                        @* <a href="#" class="nav-link" data-toggle="modal" data-target="#loginModal">
+                            <span class="icon-user"></span> Login
+                        </a> *@
+
+
+
+                        @if (user == null)
+                        {
+                            <!-- User not logged in -->
+                            <a asp-controller="User" asp-action="Login" class="nav-link "
+                                style="font-size: 12px; font-weight: 600;">
+                                <span class="icon-user"></span> Login
+                            </a>
+                        }
+                        else
+                        {
+                            <!-- User is logged in -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" style="font-size: 12px; font-weight: 600;" href="#"
+                                id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false">
+                                <span class="icon-user fon_increase" style="font-size: 14px;"></span> @user.Username
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="userDropdown">
+                                <a asp-controller="User" asp-action="Logout" class="dropdown-item  "
+                                    style="font-size: 14px; font-weight: 600;">Logout</a>
+                            </div>
+                        </li>
+                    }
+
+                    </li>
+
+
+
+                    <li class="nav-item cta cta-colored">
+                        <a asp-controller="User" asp-action="Cart" class="nav-link"
+                            style="font-size: 12px; font-weight: 600;">
+                            <span class="icon-shopping_cart" style="font-size: 14px;"></span> @if(cartCount > 0) {
+                            <span>(@cartCount)</span>
+                                                        }
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    @* <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="email">Email address</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter email">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control" id="password" placeholder="Password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div> *@
+
+
+
+
+    @RenderBody()
+
+
+
+
+
+
+    <section class="ftco-section-parallax">
+        <div class="parallax-img d-flex align-items-center">
+            <div class="container">
+                <div class="row d-flex justify-content-center py-5">
+                    <div class="col-md-7 text-center heading-section ftco-animate">
+                        <h2>Subcribe to our Newsletter</h2>
+                        <div class="row d-flex justify-content-center mt-5">
+                            <div class="col-md-8">
+                                <form method="post" class="subscribe-form" asp-controller="User" asp-action="subscribe">
+                                    <div class="form-group d-flex">
+                                        <input type="text" class="form-control" name="Email"
+                                            placeholder="Enter email address" required>
+                                        <input type="submit" value="Subscribe" class="submit px-3">
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="ftco-footer bg-light">
+    <div class="container">
+
+        <div class="row py-4">
+            <!-- BRAND -->
+            <div class="col-md-4 mb-3">
+                <h5 class="mb-2 font-weight-bold">Shefaaf Foods & Spices</h5>
+                <p class="small text-muted mb-3">
+                    Premium Kashmiri spices, dry fruits and wellness products —
+                    pure, authentic and carefully packed.
+                </p>
+
+                <ul class="ftco-footer-social list-unstyled d-flex gap-2">
+                    <li><a href="#" aria-label="YouTube"><span class="icon-youtube"></span></a></li>
+                    <li><a href="#" aria-label="Facebook"><span class="icon-facebook"></span></a></li>
+                    <li><a href="#" aria-label="Instagram"><span class="icon-instagram"></span></a></li>
+                </ul>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-md-2 mb-3">
+                <h6 class="ftco-heading-2">Quick Links</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="/product?category=all">Shop</a></li>
+                    <li><a href="/home/about">About</a></li>
+                    <li><a href="/files/Catalog.pdf" download>Catalog</a></li>
+                    <li><a href="/home/contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- HELP -->
+            <div class="col-md-3 mb-3">
+                <h6 class="ftco-heading-2">Help</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="/home/shippingInfo">Shipping Info</a></li>
+                    <li><a href="/home/returnsAndExchange">Returns & Exchange</a></li>
+                    <li><a href="/home/TermsConditions">Terms & Conditions</a></li>
+                    <li><a href="/home/PrivacyPolicy">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-md-3 mb-3">
+                <h6 class="ftco-heading-2">Contact</h6>
+                <ul class="list-unstyled footer-contact small">
+                    <li>
+                        <span class="icon-map-marker mr-2"></span>
+                        Frisal, Kulgam, Kashmir 192231
+                    </li>
+                    <li>
+                        <span class="icon-phone mr-2"></span>
+                        +91 99068754119
+                    </li>
+                    <li>
+                        <span class="icon-envelope mr-2"></span>
+                        info.shefaaffoods@gmail.com
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="my-2">
+
+        <div class="row py-2">
+            <div class="col-md-12 text-center small text-muted">
+                © <script>document.write(new Date().getFullYear());</script>
+                Shefaaf Foods & Spices. All rights reserved.
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+    <script src="~/js/jquery.min.js"></script>
+    <script src="~/js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="~/js/popper.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/js/jquery.easing.1.3.js"></script>
+    <script src="~/js/jquery.waypoints.min.js"></script>
+    <script src="~/js/jquery.stellar.min.js"></script>
+    <script src="~/js/owl.carousel.min.js"></script>
+    <script src="~/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/js/aos.js"></script>
+    <script src="~/js/jquery.animateNumber.min.js"></script>
+    <script src="~/js/bootstrap-datepicker.js"></script>
+    <script src="~/js/scrollax.min.js"></script>
+    <script src="~/js/google-map.js"></script>
+    <script src="~/js/main.js"></script>
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>
+
+
+
+<style>
+    .ftco-footer {
+    padding: 0;
+    font-size: 13px;
+}
+
+.ftco-footer h5,
+.ftco-footer h6 {
+    font-weight: 600;
+    color: #222;
+}
+
+.footer-links li {
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    color: #555;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ffa45c;
+}
+
+.ftco-footer-social li a {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    border-radius: 50%;
+    color: #333;
+}
+
+.ftco-footer-social li a:hover {
+    background: #ffa45c;
+    color: #fff;
+}
+
+.footer-contact li {
+    margin-bottom: 6px;
+    color: #555;
+}
+style/>

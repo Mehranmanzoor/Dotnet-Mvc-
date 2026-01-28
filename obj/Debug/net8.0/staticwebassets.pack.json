@@ -1,0 +1,593 @@
+{
+  "Files": [
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/obj/Debug/net8.0/scopedcss/projectbundle/P2WebMVC.bundle.scp.css",
+      "PackagePath": "staticwebassets/P2WebMVC.bundle.scp.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/ajax-loader.gif",
+      "PackagePath": "staticwebassets/css/ajax-loader.gif"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/animate.css",
+      "PackagePath": "staticwebassets/css/animate.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/aos.css",
+      "PackagePath": "staticwebassets/css/aos.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/bootstrap-datepicker.css",
+      "PackagePath": "staticwebassets/css/bootstrap-datepicker.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/flaticon.css",
+      "PackagePath": "staticwebassets/css/flaticon.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/icomoon.css",
+      "PackagePath": "staticwebassets/css/icomoon.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/ionicons.min.css",
+      "PackagePath": "staticwebassets/css/ionicons.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/jquery.timepicker.css",
+      "PackagePath": "staticwebassets/css/jquery.timepicker.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/magnific-popup.css",
+      "PackagePath": "staticwebassets/css/magnific-popup.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/open-iconic-bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/open-iconic-bootstrap.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/owl.carousel.min.css",
+      "PackagePath": "staticwebassets/css/owl.carousel.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/owl.theme.default.min.css",
+      "PackagePath": "staticwebassets/css/owl.theme.default.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/css/style.css",
+      "PackagePath": "staticwebassets/css/style.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/files/Catalog.pdf",
+      "PackagePath": "staticwebassets/files/Catalog.pdf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/backup.txt",
+      "PackagePath": "staticwebassets/fonts/flaticon/backup.txt"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.css",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.eot",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.eot"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.html",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.html"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.otf",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.otf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.svg",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.svg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.ttf",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.ttf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/font/flaticon.woff",
+      "PackagePath": "staticwebassets/fonts/flaticon/font/flaticon.woff"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/flaticon/license/license.pdf",
+      "PackagePath": "staticwebassets/fonts/flaticon/license/license.pdf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/icomoon/icomoon.eot",
+      "PackagePath": "staticwebassets/fonts/icomoon/icomoon.eot"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/icomoon/icomoon.svg",
+      "PackagePath": "staticwebassets/fonts/icomoon/icomoon.svg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/icomoon/icomoon.ttf",
+      "PackagePath": "staticwebassets/fonts/icomoon/icomoon.ttf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/icomoon/icomoon.woff",
+      "PackagePath": "staticwebassets/fonts/icomoon/icomoon.woff"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/css/_ionicons.scss",
+      "PackagePath": "staticwebassets/fonts/ionicons/css/_ionicons.scss"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/css/ionicons.min.css",
+      "PackagePath": "staticwebassets/fonts/ionicons/css/ionicons.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/fonts/ionicons.eot",
+      "PackagePath": "staticwebassets/fonts/ionicons/fonts/ionicons.eot"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/fonts/ionicons.svg",
+      "PackagePath": "staticwebassets/fonts/ionicons/fonts/ionicons.svg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/fonts/ionicons.ttf",
+      "PackagePath": "staticwebassets/fonts/ionicons/fonts/ionicons.ttf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/fonts/ionicons.woff",
+      "PackagePath": "staticwebassets/fonts/ionicons/fonts/ionicons.woff"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/ionicons/fonts/ionicons.woff2",
+      "PackagePath": "staticwebassets/fonts/ionicons/fonts/ionicons.woff2"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/open-iconic/open-iconic.eot",
+      "PackagePath": "staticwebassets/fonts/open-iconic/open-iconic.eot"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/open-iconic/open-iconic.otf",
+      "PackagePath": "staticwebassets/fonts/open-iconic/open-iconic.otf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/open-iconic/open-iconic.svg",
+      "PackagePath": "staticwebassets/fonts/open-iconic/open-iconic.svg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/open-iconic/open-iconic.ttf",
+      "PackagePath": "staticwebassets/fonts/open-iconic/open-iconic.ttf"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/fonts/open-iconic/open-iconic.woff",
+      "PackagePath": "staticwebassets/fonts/open-iconic/open-iconic.woff"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/Accessories.jpg",
+      "PackagePath": "staticwebassets/images/Accessories.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/All.jpg",
+      "PackagePath": "staticwebassets/images/All.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/Kids.jpg",
+      "PackagePath": "staticwebassets/images/Kids.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/Men.jpg",
+      "PackagePath": "staticwebassets/images/Men.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/Women.jpg",
+      "PackagePath": "staticwebassets/images/Women.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/about-1.jpg",
+      "PackagePath": "staticwebassets/images/about-1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/about-2.jpg",
+      "PackagePath": "staticwebassets/images/about-2.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/about.jpg",
+      "PackagePath": "staticwebassets/images/about.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/all1.jpg",
+      "PackagePath": "staticwebassets/images/all1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/bg_1.jpg",
+      "PackagePath": "staticwebassets/images/bg_1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/bg_2.jpg",
+      "PackagePath": "staticwebassets/images/bg_2.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/image_1.jpg",
+      "PackagePath": "staticwebassets/images/image_1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/image_2.jpg",
+      "PackagePath": "staticwebassets/images/image_2.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/person_1.jpg",
+      "PackagePath": "staticwebassets/images/person_1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/person_2.jpg",
+      "PackagePath": "staticwebassets/images/person_2.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/person_3.jpg",
+      "PackagePath": "staticwebassets/images/person_3.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/person_4.jpg",
+      "PackagePath": "staticwebassets/images/person_4.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-1.jpg",
+      "PackagePath": "staticwebassets/images/product-1.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-2.jpg",
+      "PackagePath": "staticwebassets/images/product-2.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-3.jpg",
+      "PackagePath": "staticwebassets/images/product-3.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-4.jpg",
+      "PackagePath": "staticwebassets/images/product-4.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-5.jpg",
+      "PackagePath": "staticwebassets/images/product-5.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-6.jpg",
+      "PackagePath": "staticwebassets/images/product-6.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-7.jpg",
+      "PackagePath": "staticwebassets/images/product-7.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-8.jpg",
+      "PackagePath": "staticwebassets/images/product-8.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/images/product-9.jpg",
+      "PackagePath": "staticwebassets/images/product-9.jpg"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/aos.js",
+      "PackagePath": "staticwebassets/js/aos.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/bootstrap-datepicker.js",
+      "PackagePath": "staticwebassets/js/bootstrap-datepicker.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/google-map.js",
+      "PackagePath": "staticwebassets/js/google-map.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery-3.2.1.min.js",
+      "PackagePath": "staticwebassets/js/jquery-3.2.1.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery-migrate-3.0.1.min.js",
+      "PackagePath": "staticwebassets/js/jquery-migrate-3.0.1.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.animateNumber.min.js",
+      "PackagePath": "staticwebassets/js/jquery.animateNumber.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.easing.1.3.js",
+      "PackagePath": "staticwebassets/js/jquery.easing.1.3.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets/js/jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.min.js",
+      "PackagePath": "staticwebassets/js/jquery.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.stellar.min.js",
+      "PackagePath": "staticwebassets/js/jquery.stellar.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/jquery.waypoints.min.js",
+      "PackagePath": "staticwebassets/js/jquery.waypoints.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/main.js",
+      "PackagePath": "staticwebassets/js/main.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/owl.carousel.min.js",
+      "PackagePath": "staticwebassets/js/owl.carousel.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/popper.min.js",
+      "PackagePath": "staticwebassets/js/popper.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/range.js",
+      "PackagePath": "staticwebassets/js/range.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/scrollax.min.js",
+      "PackagePath": "staticwebassets/js/scrollax.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/home/irfanusuf/Australasia_Apparels/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.P2WebMVC.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.P2WebMVC.props",
+      "PackagePath": "build\\P2WebMVC.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.P2WebMVC.props",
+      "PackagePath": "buildMultiTargeting\\P2WebMVC.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.P2WebMVC.props",
+      "PackagePath": "buildTransitive\\P2WebMVC.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

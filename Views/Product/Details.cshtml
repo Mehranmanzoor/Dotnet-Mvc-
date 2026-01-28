@@ -1,0 +1,103 @@
+﻿@model P2WebMVC.Models.ViewModels.ProductViewModel
+
+@{
+    var product = Model?.Product;
+    ViewData["Title"] = product?.Name ?? "Product Details";
+    var finalPrice = product != null
+        ? product.Price - (product.Price * product.Discount / 100)
+        : 0;
+}
+
+<section class="ftco-section">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- IMAGE -->
+            <div class="col-md-6 text-center mb-4">
+                <div class="product-detail-img">
+                    <img src="@product?.ImageUrl"
+                         alt="@product?.Name"
+                         class="img-fluid" />
+                </div>
+            </div>
+
+            <!-- DETAILS -->
+            <div class="col-md-6">
+
+                <h2 class="mb-2">@product?.Name</h2>
+
+                <!-- RATING -->
+                <div class="mb-2">
+                    @{
+                        var rating = product?.Rating ?? 0;
+                        for (int i = 1; i <= 5; i++)
+                        {
+                            <span class="@(i <= rating ? "ion-ios-star" : "ion-ios-star-outline")"></span>
+                        }
+                    }
+                    <span class="text-muted small ml-2">
+                        (@rating/5 · @(product?.Sold ?? 0) sold)
+                    </span>
+                </div>
+
+                <!-- PRICE -->
+                <div class="mb-3">
+                    @if (product?.Discount > 0)
+                    {
+                        <span class="price-old mr-2">
+                            ₹@product.Price.ToString("0")
+                        </span>
+                        <span class="price-new h4">
+                            ₹@finalPrice.ToString("0.00")
+                        </span>
+                    }
+                    else
+                    {
+                        <span class="price-new h4">
+                            ₹@product?.Price.ToString("0.00")
+                        </span>
+                    }
+                </div>
+
+                <!-- DESCRIPTION -->
+                <p class="text-dark">
+                    @product?.Description
+                </p>
+
+                <!-- META -->
+                <ul class="list-unstyled small">
+                    <li><strong>Weight:</strong> @product?.Weight</li>
+                    <li><strong>Category:</strong> @product?.Category</li>
+                    <li>
+                        <strong>Status:</strong>
+                        @(product?.Stock > 0 ? "In Stock" : "Out of Stock")
+                    </li>
+                </ul>
+
+                <!-- ADD TO CART -->
+                <form method="post"
+                      asp-controller="Product"
+                      asp-action="AddToCart"
+                      asp-route-productId="@product?.ProductId">
+
+                    <div class="d-flex align-items-center mb-3">
+                        <label class="mr-2">Qty</label>
+                        <input type="number"
+                               name="quantity"
+                               value="1"
+                               min="1"
+                               max="@product?.Stock"
+                               class="form-control w-25 text-center" />
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-black px-5 py-3">
+                        Add to Cart
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</section>
